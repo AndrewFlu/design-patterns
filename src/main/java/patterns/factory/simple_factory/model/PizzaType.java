@@ -1,9 +1,11 @@
 package patterns.factory.simple_factory.model;
 
 public enum PizzaType {
-    PEPPERONI("pepperoni"),
-    PESTO("pesto"),
-    FOUR_CHEESE("fourCheese");
+    PEPPERONI("pepperoni", "Пепперони"),
+    PESTO("pesto", "Песто"),
+    CHEESE("cheese", "Сырная"),
+    HAM_AND_CHEESE("hunAndCheese", "Ветчина и сыр")
+    ;
 
     private final String type;
     private final String ruName;
