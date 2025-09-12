@@ -6,12 +6,19 @@ public enum PizzaType {
     FOUR_CHEESE("fourCheese");
 
     private final String type;
+    private final String ruName;
+
+    PizzaType(String type, String ruName) {
+        this.type = type;
+        this.ruName = ruName;
+    }
 
     public String getType() {
         return type;
     }
 
-    PizzaType(String type) {
-        this.type = type;
+    @Override
+    public String toString() {
+        return ruName;
     }
 }

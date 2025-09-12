@@ -12,10 +12,12 @@ public class PizzaStore {
         // инициализация экземпляра нужного типа
         if (type.equals(PEPPERONI.getType()))
             pizza = new PepperoniPizza();
-        else if (type.equals(FOUR_CHEESE.getType()))
-            pizza = new FourCheezePizza();
+        else if (type.equals(CHEESE.getType()))
+            pizza = new CheesePizza();
         else if (type.equals(PESTO.getType()))
             pizza = new PestoPizza();
+        else if (type.equals(HAM_AND_CHEESE.getType()))
+            pizza = new HamAndCheesePizza();
 
         // приготовление, нарезка, упаковка пиццы
         pizza.prepare();
