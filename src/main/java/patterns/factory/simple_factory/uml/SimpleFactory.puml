@@ -1,0 +1,28 @@
+@startuml
+'https://plantuml.com/class-diagram
+' --> Зависимость (Объект использует другой объект)
+' <|-- Реализация (Реализация интерфейса классом)
+
+PizzaStore -right-> SimpleFactory
+SimpleFactory -right-> AbstractPizza
+AbstractPizza <|-- CheesePizza
+AbstractPizza <|-- PestoPizza
+AbstractPizza <|-- HamAndCheesePizza
+AbstractPizza <|-- PepperoniPizza
+
+class PizzaStore {
+orderPizza()
+}
+
+class SimpleFactory {
+createPizza()
+}
+
+class AbstractPizza {
+prepare()
+bake()
+cut()
+box()
+}
+
+@enduml
