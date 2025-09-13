@@ -1,4 +1,4 @@
-package patterns.factory.simple_factory;
+package patterns.factory.simple_factory.factories;
 
 import patterns.factory.simple_factory.model.*;
 
@@ -7,7 +7,7 @@ import static patterns.factory.simple_factory.model.PizzaType.HAM_AND_CHEESE;
 
 public class SimpleFactory {
 
-    public static AbstractPizza createPizza(String type) {
+    public AbstractPizza createPizza(String type) {
         AbstractPizza pizza = null;
 
         // инициализация экземпляра нужного типа
