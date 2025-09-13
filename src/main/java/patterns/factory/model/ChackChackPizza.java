@@ -1,4 +1,4 @@
-package patterns.factory.simple_factory.model;
+package patterns.factory.model;
 
 public class ChackChackPizza extends AbstractPizza {
 

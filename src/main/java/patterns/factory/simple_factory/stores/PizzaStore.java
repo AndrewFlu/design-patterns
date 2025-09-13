@@ -1,6 +1,6 @@
 package patterns.factory.simple_factory.stores;
 
-import patterns.factory.simple_factory.model.AbstractPizza;
+import patterns.factory.model.AbstractPizza;
 
 public abstract class PizzaStore {
 

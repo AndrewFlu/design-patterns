@@ -1,6 +1,6 @@
 package patterns.factory.simple_factory;
 
-import patterns.factory.simple_factory.model.PizzaType;
+import patterns.factory.model.PizzaType;
 import patterns.factory.simple_factory.stores.KazanPizzaStore;
 import patterns.factory.simple_factory.stores.PizzaStore;
 

@@ -1,4 +1,4 @@
-package patterns.factory.simple_factory.model;
+package patterns.factory.model;
 
 public class PodcogolPizza extends AbstractPizza {
 

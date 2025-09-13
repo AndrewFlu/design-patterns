@@ -1,6 +1,8 @@
 package patterns.factory.simple_factory.factories;
 
-import patterns.factory.simple_factory.model.*;
+import patterns.factory.model.AbstractPizza;
+import patterns.factory.model.ChackChackPizza;
+import patterns.factory.model.PizzaType;
 
 public class KazanPizzaFactory extends SimpleFactory {
 

@@ -1,4 +1,4 @@
-package patterns.factory.simple_factory.model;
+package patterns.factory.model;
 
 public abstract class AbstractPizza {
 
@@ -24,5 +24,10 @@ public abstract class AbstractPizza {
 
     public void box() {
         System.out.printf(STEP_NAME_PATTERN, pizzaType, "упаковывается");
+    }
+
+    @Override
+    public String toString() {
+        return pizzaType.toString();
     }
 }

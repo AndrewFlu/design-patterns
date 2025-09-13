@@ -1,6 +1,8 @@
 package patterns.factory.simple_factory.factories;
 
-import patterns.factory.simple_factory.model.*;
+import patterns.factory.model.AbstractPizza;
+import patterns.factory.model.PizzaType;
+import patterns.factory.model.PodcogolPizza;
 
 public class YoPizzaFactory extends SimpleFactory {
 
