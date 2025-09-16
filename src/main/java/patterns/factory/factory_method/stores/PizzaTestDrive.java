@@ -1,18 +1,18 @@
 package patterns.factory.factory_method.stores;
 
-import patterns.factory.simple_factory.model.AbstractPizza;
-import patterns.factory.simple_factory.model.PizzaType;
+import patterns.factory.factory_method.model.AbstractPizza;
+import patterns.factory.factory_method.model.PizzaType;
 
 public class PizzaTestDrive {
 
     public static void main(String[] args) {
-        PizzaStore yoPizzaStore = new YoPizzaStore();
-        PizzaStore kazanPizzaStore = new KazanPizzaStore();
+        AbstractPizzaStore yoPizzaStore = new YoPizzaStore();
+        AbstractPizzaStore kazanPizzaStore = new KazanPizzaStore();
 
-        AbstractPizza pizza = yoPizzaStore.orderPizza(PizzaType.PODCOGOL.getType());
-        System.out.println("Юра заказал пиццу " + pizza);
+        AbstractPizza pizza = yoPizzaStore.orderPizza(PizzaType.CHEESE.getType());
+        System.out.printf("Юра заказал пиццу [%s]\n", pizza);
 
-        pizza = kazanPizzaStore.orderPizza(PizzaType.CHACK_CHACK.getType());
-        System.out.println("Руслан заказал пиццу " + pizza);
+        pizza = kazanPizzaStore.orderPizza(PizzaType.CHEESE.getType());
+        System.out.printf("Руслан заказал пиццу [%s]\n", pizza);
     }
 }

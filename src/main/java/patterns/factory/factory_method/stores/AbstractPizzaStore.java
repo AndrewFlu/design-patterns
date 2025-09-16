@@ -1,8 +1,8 @@
 package patterns.factory.factory_method.stores;
 
-import patterns.factory.simple_factory.model.AbstractPizza;
+import patterns.factory.factory_method.model.AbstractPizza;
 
-public abstract class PizzaStore {
+public abstract class AbstractPizzaStore {
 
     public abstract AbstractPizza createPizza(String type); // "фабричный" метод стал абстракным методом PizzaStore
 
