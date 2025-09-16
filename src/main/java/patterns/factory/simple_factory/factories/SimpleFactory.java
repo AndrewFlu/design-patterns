@@ -1,8 +1,8 @@
 package patterns.factory.simple_factory.factories;
 
-import patterns.factory.model.*;
+import patterns.factory.simple_factory.model.*;
 
-import static patterns.factory.model.PizzaType.*;
+import static patterns.factory.simple_factory.model.PizzaType.*;
 
 public class SimpleFactory {
 

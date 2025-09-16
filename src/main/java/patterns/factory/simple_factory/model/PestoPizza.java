@@ -1,4 +1,4 @@
-package patterns.factory.model;
+package patterns.factory.simple_factory.model;
 
 public class PestoPizza extends AbstractPizza {
 

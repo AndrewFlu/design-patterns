@@ -1,7 +1,7 @@
 package patterns.factory.factory_method.stores;
 
-import patterns.factory.model.AbstractPizza;
-import patterns.factory.model.PizzaType;
+import patterns.factory.simple_factory.model.AbstractPizza;
+import patterns.factory.simple_factory.model.PizzaType;
 
 public class PizzaTestDrive {
 

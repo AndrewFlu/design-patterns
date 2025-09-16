@@ -1,7 +1,7 @@
 package patterns.factory.simple_factory.stores;
 
 import patterns.factory.simple_factory.factories.YoPizzaFactory;
-import patterns.factory.model.AbstractPizza;
+import patterns.factory.simple_factory.model.AbstractPizza;
 
 public class YoPizzaStore extends PizzaStore {
 
