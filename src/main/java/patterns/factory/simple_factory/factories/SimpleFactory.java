@@ -3,7 +3,6 @@ package patterns.factory.simple_factory.factories;
 import patterns.factory.simple_factory.model.*;
 
 import static patterns.factory.simple_factory.model.PizzaType.*;
-import static patterns.factory.simple_factory.model.PizzaType.HAM_AND_CHEESE;
 
 public class SimpleFactory {
 

@@ -25,4 +25,9 @@ public abstract class AbstractPizza {
     public void box() {
         System.out.printf(STEP_NAME_PATTERN, pizzaType, "упаковывается");
     }
+
+    @Override
+    public String toString() {
+        return pizzaType.toString();
+    }
 }
